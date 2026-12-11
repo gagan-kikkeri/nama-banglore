@@ -1,5 +1,3 @@
-# Example placeholder representing a *.pyo optimized bytecode file
-# Random non-binary placeholder values only
-example_optimized_tag=PYO_SAMPLE_3194
-random_hash=c8d20e5f19a47b63
-optimization_level=1
+optimized_tag=
+hash=
+optimization_level=

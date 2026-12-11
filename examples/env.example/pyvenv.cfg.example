@@ -1,5 +1,4 @@
-# Example placeholder representing an env/ virtual environment folder
-home = /example/random/env_7382/bin
-include-system-site-packages = false
-version = 3.12.0
-prompt = random-env-7382
+home=
+include-system-site-packages=
+version=
+prompt=

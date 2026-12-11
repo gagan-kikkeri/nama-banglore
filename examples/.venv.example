@@ -1,5 +1,4 @@
-# Example placeholder representing a .venv virtual environment configuration
-home = /example/random/python3/bin
-include-system-site-packages = false
-version = 3.12.0
-prompt = example-venv-4719
+home=
+include-system-site-packages=
+version=
+prompt=

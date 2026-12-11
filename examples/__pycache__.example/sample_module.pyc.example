@@ -1,5 +1,3 @@
-# Example placeholder for ignored __pycache__/ directory
-# Random module bytecode stub metadata (non-executable text example)
-module_id = "sample_worker_4917"
-magic_header = "EXMPL-PYC-9381"
-checksum = "a7f29c01e4b83d62"
+module_id=
+magic_header=
+checksum=
