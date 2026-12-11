@@ -40,6 +40,19 @@ Namma Bengaluru suffers severe dual arterial crises during monsoon spells: catas
 
 ---
 
+## 📸 Portal Screenshots
+
+### 1. ICCC Unified Command Center (`http://127.0.0.1:8000`)
+![ICCC Unified Command Center](docs/screenshots/iccc_command_center.png)
+
+### 2. Citizen Safety & Hazard Reporting Portal (`http://127.0.0.1:8000/citizen`)
+![Citizen Safety Portal](docs/screenshots/citizen_portal.png)
+
+### 3. Field Responder & Municipal Operative Portal (`http://127.0.0.1:8000/responder`)
+![Field Responder Console](docs/screenshots/responder_console.png)
+
+---
+
 ## 🧠 Hardcoded Google Gemini AI Core Integration
 
 HK-RHS features permanently wired, zero-setup Google Gemini AI intelligence driving real-time municipal operations across all three portals without manual API key entry.
@@ -193,6 +206,8 @@ nama-banglore/
 │   └── gazebo_orchestrator.py
 ├── scripts/                 # Localhost Gazebo + FastAPI verification harness
 │   └── verify_gazebo_localhost.py
+├── docs/
+│   └── screenshots/         # Live captured screenshots of the ICCC, Citizen, and Responder portals
 ├── index.html               # Unified ICCC Command Center + Video AI Studio + Split Cockpit
 ├── citizen.html             # Citizen Safety PWA (Mobile-First UI, 1-Tap Form, Depth Estimator)
 ├── responder.html           # Field Responder Portal (BBMP Crew, Police 112, BTP Inspector Console)
